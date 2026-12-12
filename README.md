@@ -12,7 +12,7 @@ A lightweight, asynchronous Layer-4 TLS SNI (Server Name Indication) router writ
 
 ## Quick Start
 
-![Build Status](https://img.shields.io/badge/build-failed-red?logo=github&logoColor=white)
+![Build Status](https://img.shields.io/badge/build-passed-green?logo=github&logoColor=white)
 
 ### Prerequisites
 
