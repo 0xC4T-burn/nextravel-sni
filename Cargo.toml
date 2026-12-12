@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-thread = "0.1.0"
-tls-parser = "0.12.2"
-tokio = "1.54.1"
+dotenvy = "0.15"
+tls-parser = "0.12"
+tokio = { version = "1", features = ["net", "time", "rt", "rt-multi-thread", "io-util", "macros"] }
