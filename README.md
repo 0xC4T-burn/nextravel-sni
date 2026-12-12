@@ -12,6 +12,8 @@ A lightweight, asynchronous Layer-4 TLS SNI (Server Name Indication) router writ
 
 ## Quick Start
 
+![Build Status](https://img.shields.io/badge/build-failed-red?logo=github&logoColor=white)
+
 ### Prerequisites
 
 - [Rust](https://rust-lang.org) (edition 2021 or newer)
