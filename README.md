@@ -91,4 +91,4 @@ sudo systemctl enable --now sni-router
 
 ## License
 
-MIT
+AGPL 3.0
