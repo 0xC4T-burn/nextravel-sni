@@ -37,6 +37,9 @@ A lightweight, asynchronous Layer-4 TLS SNI (Server Name Indication) router writ
    ./target/release/sni-router
    ```
 
+
+
+
 ## Configuration
 
 Configure the router using a `.env` file in the working directory or via environment variables:
@@ -48,11 +51,11 @@ Configure the router using a `.env` file in the working directory or via environ
 
 ## Testing Locally
 
-You can verify routing behavior without modifying your `/etc/hosts` file by using `curl --resolve`:
+use the test script (download it from releases)
 
-```bash
-curl -k --resolve account.test.local:8443:127.0.0.1 https://test.local
-```
+```mkdir -p scripts
+chmod +x scripts/test.py
+python3 scripts/test.py```
 
 ## Deploying on Linux (systemd)
 
@@ -91,4 +94,4 @@ sudo systemctl enable --now sni-router
 
 ## License
 
-AGPL 3.0
+Apache 2.0
