@@ -53,9 +53,9 @@ Configure the router using a `.env` file in the working directory or via environ
 
 use the test script (download it from releases)
 
-```mkdir -p scripts
+mkdir -p scripts
 chmod +x scripts/test.py
-python3 scripts/test.py```
+python3 scripts/test.py
 
 ## Deploying on Linux (systemd)
 
